@@ -1,0 +1,160 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <title>Heday Ocean | Productos del Mar</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+  <style>
+    body {
+      margin: 0;
+      font-family: Arial, sans-serif;
+      background: #f4f9fc;
+      color: #033047;
+    }
+    header {
+      background: #033047;
+      color: white;
+      text-align: center;
+      padding: 20px;
+    }
+    .btn {
+      background: #1cb5e0;
+      color: white;
+      padding: 10px 18px;
+      border-radius: 30px;
+      text-decoration: none;
+      font-weight: bold;
+    }
+    section {
+      padding: 20px 15px;
+    }
+    h2 {
+      text-align: center;
+    }
+    .catalogo-grid {
+      display: grid;
+      grid-template-columns: 1fr;
+      gap: 18px;
+    }
+    .producto {
+      background: white;
+      border-radius: 12px;
+      padding: 15px;
+      box-shadow: 0 3px 8px rgba(0,0,0,0.1);
+      text-align: center;
+    }
+    .producto img {
+      width: 100%;
+      border-radius: 10px;
+    }
+    .precio {
+      font-size: 18px;
+      color: #1cb5e0;
+      font-weight: bold;
+    }
+    .whatsapp {
+      position: fixed;
+      bottom: 20px;
+      right: 20px;
+      background: #25D366;
+      color: white;
+      padding: 14px 18px;
+      border-radius: 50px;
+      text-decoration: none;
+      font-weight: bold;
+      z-index: 999;
+    }
+    footer {
+      background: #033047;
+      color: white;
+      text-align: center;
+      padding: 12px;
+      font-size: 14px;
+    }
+
+    @media (min-width: 768px) {
+      .catalogo-grid {
+        grid-template-columns: repeat(2, 1fr);
+      }
+    }
+  </style>
+</head>
+
+<body>
+
+<header>
+  <h1>HEDAY OCEAN</h1>
+  <p>Distribuidora de productos frescos del mar</p>
+  <a class="btn" href="https://wa.me/569XXXXXXXX">Cotizar por WhatsApp</a>
+</header>
+
+<section>
+  <h2>Catálogo de Productos</h2>
+
+  <div class="catalogo-grid">
+
+    <!-- ===== PRODUCTO – EDITABLE ===== -->
+    <div class="producto">
+      <!-- IMAGEN DE REFERENCIA -->
+      <img src="https://images.unsplash.com/photo-1553621042-f6e147245754" alt="Reineta a granel">
+      <!-- EDITA EL TITULO -->
+      <h3>Reineta a granel</h3>
+      <!-- EDITA EL PRECIO -->
+      <p class="precio">$XX.XXX x kg</p>
+    </div>
+
+    <div class="producto">
+      <img src="https://images.unsplash.com/photo-1568572933382-74d440642117" alt="Reineta filetada al vacío">
+      <h3>Reineta fileteada al vacío</h3>
+      <p class="precio">$XX.XXX x kg</p>
+    </div>
+
+    <div class="producto">
+      <img src="https://images.pexels.com/photos/46239/crab-seafood-shellfish-food-46239.jpeg" alt="Pinzas de jaiba">
+      <h3>Pinzas de jaiba</h3>
+      <p class="precio">$XX.XXX x 500g</p>
+    </div>
+
+    <div class="producto">
+      <img src="https://images.pexels.com/photos/616401/pexels-photo-616401.jpeg" alt="Carne de jaiba">
+      <h3>Carne de jaiba</h3>
+      <p class="precio">$XX.XXX x 500g</p>
+    </div>
+
+    <div class="producto">
+      <img src="https://images.pexels.com/photos/3296273/pexels-photo-3296273.jpeg" alt="Machas">
+      <h3>Machas</h3>
+      <p class="precio">$XX.XXX x kg</p>
+    </div>
+
+    <div class="producto">
+      <img src="https://images.unsplash.com/photo-1570518288500-94f3bb47a88c" alt="Navajuelas">
+      <h3>Navajuelas</h3>
+      <p class="precio">$XX.XXX x kg</p>
+    </div>
+
+    <div class="producto">
+      <img src="https://images.unsplash.com/photo-1585493017227-c6650524d48d" alt="Locos">
+      <h3>Locos</h3>
+      <p class="precio">$XX.XXX x kg</p>
+    </div>
+
+    <!-- ===== FIN PRODUCTOS ===== -->
+
+  </div>
+</section>
+
+<section style="text-align:center; padding:15px;">
+  <h2>Contacto y Redes</h2>
+  <p>Síguenos en Instagram:</p>
+  <!-- EDITA TU INSTAGRAM -->
+  <a href="https://instagram.com/TU_INSTAGRAM" target="_blank">@TU_INSTAGRAM</a>
+</section>
+
+<a class="whatsapp" href="https://wa.me/569XXXXXXXX">WhatsApp</a>
+
+<footer>© 2025 Heday Ocean</footer>
+
+</body>
+</html>
